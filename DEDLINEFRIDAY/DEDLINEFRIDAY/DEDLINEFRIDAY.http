@@ -1,0 +1,6 @@
+@DEDLINEFRIDAY_HostAddress = http://localhost:5083
+
+GET {{DEDLINEFRIDAY_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
